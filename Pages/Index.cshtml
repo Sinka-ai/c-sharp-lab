@@ -1,0 +1,93 @@
+@page
+@model ToDoApp.Pages.IndexModel
+@{
+    Layout = null; // No shared layout needed for single page app
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="~/css/site.css">
+    <!-- Using FontAwesome for icons slightly, or just SVG. Let's use simple SVG inside helper or just unicode/css shapes where possible to avoid external deps if blocked. But FontAwesome CDN is usually safe. I'll use inline SVGs for robustness. -->
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <div class="app-header">
+            T<span class="logo-o">✓</span>D<span class="logo-o">✓</span>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <a href="?category=Personal" class="tab @(Model.Category == "Personal" ? "active" : "")">Personal</a>
+            <a href="?category=Professional" class="tab @(Model.Category == "Professional" ? "active" : "")">Professional</a>
+        </div>
+
+        <!-- Add Form -->
+        <form method="post" asp-page-handler="Add" class="input-area">
+            <input type="hidden" name="category" value="@Model.Category" />
+            <input type="text" name="NewTaskTitle" class="task-input" placeholder="What do you need to do?" required />
+            <button type="submit" class="btn-add">ADD</button>
+        </form>
+
+        <!-- Task List -->
+        <div class="task-list">
+            @foreach (var task in Model.Tasks)
+            {
+                <div class="task-item">
+                    <form method="post" asp-page-handler="Toggle" asp-route-id="@task.Id" asp-route-category="@Model.Category" style="margin:0;">
+                        <button type="submit" class="task-checkbox @(task.IsCompleted ? "completed" : "")">
+                            @if (task.IsCompleted)
+                            {
+                                <!-- Checkmark Icon -->
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            }
+                            else
+                            {
+                                <!-- Circle Icon -->
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                </svg>
+                            }
+                        </button>
+                    </form>
+
+                    <span class="task-text @(task.IsCompleted ? "completed" : "")">
+                        @task.Title
+                    </span>
+
+                    <form method="post" asp-page-handler="Delete" asp-route-id="@task.Id" asp-route-category="@Model.Category" style="margin-left:auto;">
+                        <button type="submit" class="btn-delete">
+                            <!-- Trash Icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="3 6 5 6 21 6"></polyline>
+                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            }
+
+            <!-- Clear Button -->
+            <form method="post" asp-page-handler="Clear" asp-route-category="@Model.Category" class="clear-area">
+                <button type="submit" class="btn-clear">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    Clear Completed
+                </button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

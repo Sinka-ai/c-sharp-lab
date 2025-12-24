@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "DrWBoYnhp9lDj1JsUDkZkEWLEeluC6cdr9xP4YBesEQ=",
+  "Source": "ToDoApp",
+  "BasePath": "_content/ToDoApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ToDoApp/wwwroot",
+      "Source": "ToDoApp",
+      "ContentRoot": "/Users/designer/Documents/C# lab app/wwwroot/",
+      "BasePath": "_content/ToDoApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/designer/Documents/C# lab app/obj/Debug/net9.0/compressed/4bmfksnjcg-zv72fduuq6.gz",
+      "SourceId": "ToDoApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/designer/Documents/C# lab app/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/ToDoApp",
+      "RelativePath": "css/site#[.{fingerprint=zv72fduuq6}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/designer/Documents/C# lab app/wwwroot/css/site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "65ebg8t8fw",
+      "Integrity": "Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/designer/Documents/C# lab app/wwwroot/css/site.css"
+    },
+    {
+      "Identity": "/Users/designer/Documents/C# lab app/wwwroot/css/site.css",
+      "SourceId": "ToDoApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/designer/Documents/C# lab app/wwwroot/",
+      "BasePath": "_content/ToDoApp",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zv72fduuq6",
+      "Integrity": "kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "/Users/designer/Documents/C# lab app/obj/Debug/net9.0/compressed/4bmfksnjcg-zv72fduuq6.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000880281690"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1135"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 19:37:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "/Users/designer/Documents/C# lab app/wwwroot/css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3567"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 19:37:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "/Users/designer/Documents/C# lab app/obj/Debug/net9.0/compressed/4bmfksnjcg-zv72fduuq6.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1135"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 19:37:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zv72fduuq6.css",
+      "AssetFile": "/Users/designer/Documents/C# lab app/obj/Debug/net9.0/compressed/4bmfksnjcg-zv72fduuq6.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000880281690"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1135"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 19:37:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zv72fduuq6"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zv72fduuq6.css",
+      "AssetFile": "/Users/designer/Documents/C# lab app/wwwroot/css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3567"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 19:37:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zv72fduuq6"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kUjSApLk4b6Mi/Eca6ijNxeKP0ue1NPdPSoz8Lzm6KY="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zv72fduuq6.css.gz",
+      "AssetFile": "/Users/designer/Documents/C# lab app/obj/Debug/net9.0/compressed/4bmfksnjcg-zv72fduuq6.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1135"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 19:37:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zv72fduuq6"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Why9eAnsvdQN//ZxENPOp13147GIX4sGAag2evL5fpc="
+        }
+      ]
+    }
+  ]
+}

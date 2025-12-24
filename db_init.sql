@@ -1,0 +1,8 @@
+-- SQLite Script
+CREATE TABLE IF NOT EXISTS Tasks (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Title TEXT NOT NULL,
+    IsCompleted INTEGER NOT NULL DEFAULT 0, -- 0 = False, 1 = True
+    Category TEXT NOT NULL,
+    CreatedAt TEXT NOT NULL
+);
